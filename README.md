@@ -6,7 +6,7 @@ Robot autonome qui suit une ligne au sol, réalisé dans le cadre de ma formatio
 
 - Intégration des composants
 - Câblage du robot
-- Programmation du microcontrôleur STM32
+- Programmation du microcontrôleur STM32 en C++ sous l'IDE Arm Mbed (Mbed OS) sur carte Nucleo STM32
 - Simulation sous Proteus
 
 ## 🧰 Technologies
