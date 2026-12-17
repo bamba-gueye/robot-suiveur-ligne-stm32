@@ -11,9 +11,9 @@ Robot autonome qui suit une ligne au sol, réalisé dans le cadre de ma formatio
 
 ## 🧰 Technologies
 
-![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white)
-![Proteus](https://img.shields.io/badge/Proteus-1E6F9F?style=flat&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+[![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white)](https://www.st.com/content/st_com/en/products/microcontrollers-microprocessors.html)
+[![Proteus](https://img.shields.io/badge/Proteus-1E6F9F?style=flat&logoColor=white)](https://www.labcenter.com)
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)](https://en.cppreference.com/w/cpp)
 
 ## 📌 État du dépôt
 
